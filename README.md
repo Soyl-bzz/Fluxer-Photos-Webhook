@@ -7,7 +7,7 @@ Can be used in a terminal, or with a GUI as shown. 100% Claudeslop.
 
 If you need to change the webhook at some point, do one of the following:
 
-1, Re-run setup 
+1. Re-run setup 
 
 With the exe: open a Command Prompt or PowerShell in the folder and run vrchat-webhook.exe --setup. With the Python script it's python vrchat_webhook.py --setup.
 Paste the new URL when asked. The other questions (folder, display name, message) show your current values in brackets, so press Enter to keep each one.
